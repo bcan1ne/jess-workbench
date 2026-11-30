@@ -1,15 +1,15 @@
 {
-  "checked": "2026-11-23",
+  "checked": "2026-11-30",
   "lastRun": {
-    "ok": false,
-    "at": "2026-11-23",
-    "reason": "Response was not parseable JSON: Unexpected non-whitespace character after JSON at position 456 (line 21 column 1)"
+    "ok": true,
+    "at": "2026-11-30",
+    "reason": ""
   },
   "boards": {
     "greenhouse:mavenclinic": {
       "name": "Maven Clinic",
       "ok": true,
-      "postings": 35,
+      "postings": 34,
       "reason": ""
     },
     "greenhouse:progyny": {
@@ -21,7 +21,7 @@
     "greenhouse:carrotfertility": {
       "name": "Carrot Fertility",
       "ok": true,
-      "postings": 14,
+      "postings": 13,
       "reason": ""
     },
     "greenhouse:oviahealth": {
@@ -51,7 +51,7 @@
     "greenhouse:garnerhealth": {
       "name": "Garner Health",
       "ok": true,
-      "postings": 59,
+      "postings": 56,
       "reason": ""
     },
     "greenhouse:headway": {
@@ -87,7 +87,7 @@
     "greenhouse:omadahealth": {
       "name": "Omada Health",
       "ok": true,
-      "postings": 25,
+      "postings": 27,
       "reason": ""
     },
     "greenhouse:hingehealth": {
