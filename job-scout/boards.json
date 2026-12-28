@@ -1,15 +1,15 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "lastRun": {
     "ok": false,
-    "at": "2026-12-21",
-    "reason": "Response was not parseable JSON: Unexpected non-whitespace character after JSON at position 14493 (line 245 column 1)"
+    "at": "2026-12-28",
+    "reason": "Response was not parseable JSON: Unexpected token 'J', \"[JSON array\"... is not valid JSON"
   },
   "boards": {
     "greenhouse:mavenclinic": {
       "name": "Maven Clinic",
       "ok": true,
-      "postings": 31,
+      "postings": 33,
       "reason": ""
     },
     "greenhouse:progyny": {
@@ -51,7 +51,7 @@
     "greenhouse:garnerhealth": {
       "name": "Garner Health",
       "ok": true,
-      "postings": 54,
+      "postings": 49,
       "reason": ""
     },
     "greenhouse:headway": {
@@ -87,7 +87,7 @@
     "greenhouse:omadahealth": {
       "name": "Omada Health",
       "ok": true,
-      "postings": 28,
+      "postings": 23,
       "reason": ""
     },
     "greenhouse:hingehealth": {
